@@ -1,0 +1,86 @@
+# Hi there 👋, I'm Samiru Nuwanaka
+
+## 🔭 About Me
+I'm a **BioMedical Engineering student at the University of Moratuwa (UoM)** passionate about the intersection of **healthcare and technology**. I enjoy exploring **medical devices, data analysis, and software solutions** for healthcare innovation.  
+
+- 🌱 I’m currently learning **Python for data analysis and medical AI applications**
+- ⚡ Fun fact: I love combining **electronics, programming, and healthcare projects** to solve real-world problems
+
+
+<h2>🛠️ Tech Stack</h2>
+
+<table align="center">
+  <tr>
+    <th>Languages</th>
+    <th>Frameworks & Libraries</th>
+    <th>Tools & Platforms</th>
+    <th>Databases</th>
+  </tr>
+  <tr>
+    <td style="display:flex;">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" width="40" height="40"/>
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript" width="40" height="40"/>
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" alt="C++" width="40" height="40"/>
+    </td>
+    <td style="display:flex;">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React" width="40" height="40"/>
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js" width="40" height="40"/>
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" alt="Spring Boot" width="40" height="40"/>
+    </td>
+    <td style="display:flex;">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" width="40" height="40"/>
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" alt="Linux" width="40" height="40"/>
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="VS Code" width="40" height="40"/>
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/netbeans/netbeans-original.svg" alt="NetBeans" width="40" height="40"/>
+      <img src="https://images.g2crowd.com/uploads/product/image/large_detail/large_detail_55da269609bde6556a387629b0594314/altium-altium-designer.png" alt="Altium Designer" width="40" height="40"/>
+      <img src="https://img.icons8.com/color/48/solidworks.png" alt="SolidWorks" width="40" height="40"/>
+    </td>
+    <td style="display:flex;">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="MySQL" width="40" height="40"/>
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="40" height="40"/>
+    </td>
+  </tr>
+</table>
+
+
+## 📈 GitHub Stats
+<div align="center" style="display:flex;">
+<img src="https://github-readme-stats.vercel.app/api?username=samirunuwanaka&show_icons=true&theme=dark" alt="Samiru's GitHub stats">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=samirunuwanaka&layout=compact&langs_count=5&theme=tokyonight" alt="Top Languages">
+</div>
+
+## 📫 How to reach me
+- Email: wasamirunuwanaka@gmail.com 
+- <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" 
+       alt="LinkedIn" width="20" height="20"/>LinkedIn: [LinkedIn](https://www.linkedin.com/in/samiru-nuwanaka-39b6292a7)
+
+
+## 💻 Projects
+
+<div style="display: flex; gap: 20px;">
+
+  <div align="center">
+    <a href="https://github.com/samirunuwanaka/sem-3-biomedical-devise-design-project">
+      <img src="https://github.com/samirunuwanaka/sem-3-biomedical-devise-design-project-remake/blob/main/Images/589110130_122224127384044682_594904010079708495_n.jpg" width="150" />
+    </a>
+    <br>
+    <strong>Medical Device Prototype</strong><br>
+    A sensor-based project for monitoring blood loss after delivery of a baby. That helps to reduce deaths of mothers after delivering of the baby.
+  </div>
+  <hr>
+
+</div>
+
+<a href="https://www.linkedin.com/in/samiru-nuwanaka-39b6292a7">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" 
+       alt="LinkedIn" width="20" height="20"/> Certifications
+</a>
+<hr>
+
+## 🤝 Volunteering
+
+### 🎓 University Event Volunteer
+- Roteract Club, AIESEC iGV [LinkedIn](https://www.linkedin.com/in/samiru-nuwanaka-39b6292a7)
+- Coordinated logistics for student events
+
+🔗 More details on my [LinkedIn](https://www.linkedin.com/in/samiru-nuwanaka-39b6292a7) profile.
