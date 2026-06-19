@@ -1,4 +1,9 @@
 # Hi there 👋, I'm Samiru Nuwanaka
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&center=true&vCenter=true&width=400&lines=Biomedical+Engineer;AI+%26+Embedded" />
+  <br>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&center=true&vCenter=true&width=600&lines=Electronics+%26+Telecommunication;Enthusiast" />
+</p>
 
 ## 🔭 About Me
 I'm a **BioMedical Engineering student at the University of Moratuwa (UoM)** passionate about the intersection of **healthcare and technology**. I enjoy exploring **medical devices, data analysis, and software solutions** for healthcare innovation.  
@@ -46,8 +51,12 @@ I'm a **BioMedical Engineering student at the University of Moratuwa (UoM)** pas
 ## 📈 GitHub Stats
 <div align="center" style="display:flex;">
 <img src="https://github-readme-stats.vercel.app/api?username=samirunuwanaka&show_icons=true&theme=dark" alt="Samiru's GitHub stats">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=samirunuwanaka&layout=compact&langs_count=5&theme=tokyonight" alt="Top Languages">
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=samirunuwanaka&theme=tokyonight">
 </div>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=samirunuwanaka&layout=compact&langs_count=5&theme=tokyonight" alt="Top Languages">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=samirunuwanaka&theme=tokyo-night">
+</p>
 
 ## 📫 How to reach me
 - Email: wasamirunuwanaka@gmail.com 
@@ -84,3 +93,9 @@ I'm a **BioMedical Engineering student at the University of Moratuwa (UoM)** pas
 - Coordinated logistics for student events
 
 🔗 More details on my [LinkedIn](https://www.linkedin.com/in/samiru-nuwanaka-39b6292a7) profile.
+
+<p align="center">
+  <a href="https://www.paypal.com/paypalme/yourusername">
+    <img src="https://img.shields.io/badge/Support%20via-PayPal-00457C?style=for-the-badge&logo=paypal" />
+  </a>
+</p>
