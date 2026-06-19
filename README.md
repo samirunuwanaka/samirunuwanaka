@@ -66,19 +66,20 @@ I'm a **BioMedical Engineering student at the University of Moratuwa (UoM)** pas
 
 ## 💻 Projects
 
-<div style="display: flex; gap: 20px;">
-
-  <div align="center">
-    <a href="https://github.com/samirunuwanaka/sem-3-biomedical-devise-design-project">
-      <img src="https://github.com/samirunuwanaka/sem-3-biomedical-devise-design-project-remake/blob/main/Images/589110130_122224127384044682_594904010079708495_n.jpg" width="150" />
-    </a>
-    <br>
-    <strong>Medical Device Prototype</strong><br>
-    A sensor-based project for monitoring blood loss after delivery of a baby. That helps to reduce deaths of mothers after delivering of the baby.
-  </div>
-  <hr>
-
-</div>
+<table>
+  <tr>
+    <td width="170" valign="top">
+      <a href="https://github.com/samirunuwanaka/sem-3-biomedical-devise-design-project">
+        <img src="https://raw.githubusercontent.com/samirunuwanaka/sem-3-biomedical-devise-design-project-remake/main/Images/589110130_122224127384044682_594904010079708495_n.jpg" width="150"/>
+      </a>
+    </td>
+    <td valign="top">
+      <h3 align="center">Medical Device Prototype</h3>
+      A sensor-based project for monitoring blood loss after delivery of a baby.<br>
+      This helps reduce maternal deaths after childbirth.
+    </td>
+  </tr>
+</table>
 
 <a href="https://www.linkedin.com/in/samiru-nuwanaka-39b6292a7">
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" 
