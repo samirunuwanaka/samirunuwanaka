@@ -66,6 +66,8 @@ I'm a **BioMedical Engineering student at the University of Moratuwa (UoM)** pas
 
 ## 💻 Projects
 
+## 💻 Projects
+
 <table>
   <tr>
     <td width="170" valign="top">
@@ -77,6 +79,17 @@ I'm a **BioMedical Engineering student at the University of Moratuwa (UoM)** pas
       <h3 align="center">Medical Device Prototype</h3>
       A sensor-based project for monitoring blood loss after delivery of a baby.<br>
       This helps reduce maternal deaths after childbirth.
+    </td>
+  </tr>
+  <tr>
+    <td width="170" valign="top">
+      <a href="https://github.com/samirunuwanaka/FairVision-CNN-based.git">
+        <img src="https://github.com/samirunuwanaka/FairVision-CNN-based/blob/main/streamlit%20app.png" width="150"/>
+      </a>
+    </td>
+    <td valign="top">
+      <h3 align="center">FairVision: Bias Detection & Mitigation</h3>
+      An end-to-end computer vision pipeline focused on identifying and mitigating demographic bias in custom CNN age classification systems.
     </td>
   </tr>
 </table>
