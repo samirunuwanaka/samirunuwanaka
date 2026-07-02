@@ -109,7 +109,7 @@ I'm a **BioMedical Engineering student at the University of Moratuwa (UoM)** pas
 🔗 More details on my [LinkedIn](https://www.linkedin.com/in/samiru-nuwanaka-39b6292a7) profile.
 
 <p align="center">
-  <a href="https://www.paypal.com/paypalme/yourusername">
+  <a href="https://www.paypal.com/donate/?hosted_button_id=9ZD24346A5WSS">
     <img src="https://img.shields.io/badge/Support%20via-PayPal-00457C?style=for-the-badge&logo=paypal" />
   </a>
 </p>
