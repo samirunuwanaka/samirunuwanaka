@@ -26,6 +26,7 @@ I'm a **BioMedical Engineering student at the University of Moratuwa (UoM)** pas
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" width="40" height="40"/>
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript" width="40" height="40"/>
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" alt="C++" width="40" height="40"/>
+      <!---<a href="https://flutlab.io"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flutter/flutter-original.svg" alt="Flutter" width="40" height="40"/></a>--->
     </td>
     <td style="display:flex;">
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React" width="40" height="40"/>
@@ -39,6 +40,7 @@ I'm a **BioMedical Engineering student at the University of Moratuwa (UoM)** pas
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/netbeans/netbeans-original.svg" alt="NetBeans" width="40" height="40"/>
       <img src="https://images.g2crowd.com/uploads/product/image/large_detail/large_detail_55da269609bde6556a387629b0594314/altium-altium-designer.png" alt="Altium Designer" width="40" height="40"/>
       <img src="https://img.icons8.com/color/48/solidworks.png" alt="SolidWorks" width="40" height="40"/>
+      <img src="https://www.antigravityide.app/logo.png" alt="Antigravity" width="40" height="40"/>
     </td>
     <td style="display:flex;">
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="MySQL" width="40" height="40"/>
