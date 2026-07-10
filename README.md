@@ -85,8 +85,8 @@ I'm a **BioMedical Engineering student at the University of Moratuwa (UoM)** pas
   </tr>
   <tr>
     <td width="170" valign="top">
-      <a href="https://github.com/samirunuwanaka/FairVision-CNN-based.git">
-        <img src="https://github.com/samirunuwanaka/FairVision-CNN-based/blob/main/streamlit%20app.png" width="150"/>
+      <a href="https://github.com/samirunuwanaka/CAME_Projects/tree/606422221ae398636d46dd115f92b6cc1498be5d">
+        <img src="https://github.com/samirunuwanaka/CAME_Projects/blob/606422221ae398636d46dd115f92b6cc1498be5d/streamlit%20app.png" width="150"/>
       </a>
     </td>
     <td valign="top">
