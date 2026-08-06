@@ -10,11 +10,12 @@
 % Colors, links, icons
 \usepackage[x11names]{xcolor}
 \usepackage{hyperref}
+\usepackage{qrcode}
 
 % (Section header color defined above)
 
 % Personal data
-\name{Samiru}{Nuwanaka}
+\name{\color{cvblue!80}Samiru}{\color{cvblue!80}Nuwanaka}
 \address{70/A/2, Sri Sumangala Mawatha}{Galle}{Sri Lanka}
 \email{wasamirunuwanaka@gmail.com}
 \phone{+94 766 693 8388}
@@ -65,13 +66,20 @@
 
 \vspace{-4.5cm}
 \noindent
+\begin{minipage}[c]{0.18\textwidth}
+  \centering
+  \qrcode[height=3.0cm]{https://samirunuwanaka.github.io/samirunuwanaka}
+\end{minipage}%
 \hfill
-\begin{tikzpicture}
-\clip (0,0) ellipse (1.5cm and 2cm);
-\node at (0,0) {\includegraphics[height=4.5cm]{image.png}};
-% border line
-\draw[black!20, line width=0.6pt] (0,0) ellipse (1.5cm and 2cm);
-\end{tikzpicture}
+\begin{minipage}[c]{0.75\textwidth}
+  \raggedleft
+  \begin{tikzpicture}
+    \clip (0,0) ellipse (1.5cm and 2cm);
+    \node at (0,0) {\includegraphics[height=4.5cm]{image.png}};
+    % border line
+    \draw[black!20, line width=0.6pt] (0,0) ellipse (1.5cm and 2cm);
+  \end{tikzpicture}
+\end{minipage}
 
 % LinkedIn left / GitHub right
 \vspace{5mm}

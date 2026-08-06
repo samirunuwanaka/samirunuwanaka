@@ -1,480 +1,139 @@
-Here's a startup-quality GitHub project idea that automatically builds and maintains your portfolio website.
-
-# 📁 PortfolioPilot AI
-
-## Intelligent GitHub Portfolio Generator & Repository Management System
-![PortfolioPilot](PortfolioPilot.png)
-![License](https://img.shields.io/badge/License-MIT-green.svg)
-![C++](https://img.shields.io/badge/C++-17-blue.svg)
-![GitHub](https://img.shields.io/badge/GitHub-Automation-success.svg)
-![AI](https://img.shields.io/badge/AI-Powered-orange.svg)
-
----
-
-# 🌍 Overview
-
-**PortfolioPilot AI** is an intelligent GitHub portfolio management platform that automatically organizes repositories into categories, generates a professional portfolio website, updates project metadata, and keeps repository structures synchronized.
-
-Unlike a static GitHub Pages site, PortfolioPilot AI continuously monitors repositories and generates an interactive portfolio with automatic categorization, filtering, search, analytics, and documentation.
-
----
-
-# 🎯 Vision
-
-Create a self-maintaining developer portfolio that automatically evolves as new repositories are created.
-
----
-
-# 🚀 Core Features
-
-## 📂 Intelligent Repository Scanner
-
-Scans
-
-* Public repositories
-* Private repositories (with permission)
-* Organizations
-* Git submodules
-* Branches
-* Releases
-* GitHub Pages
-
-Supports
-
-* GitHub REST API
-* GitHub GraphQL API
-* Local Git repositories
-
----
-
-## 📁 Automatic Category Generator
-
-Automatically classifies repositories into folders such as
-
-```
-Robotics/
-
-Healthcare/
-
-Agriculture/
-
-Artificial Intelligence/
-
-Machine Learning/
-
-Embedded Systems/
-
-Biomedical/
-
-IoT/
-
-Automation/
-
-Research/
-
-Electronics/
-
-Computer Vision/
-
-Mobile Apps/
-
-Desktop Applications/
-
-Libraries/
-
-Open Source/
-
-Competitions/
-
-Personal/
-
-Archived/
-```
-
-Categories can be customized through configuration files.
-
----
-
-## 📑 Intelligent `.gitmodules` Manager
-
-A C++ backend utility
-
-* Reads existing `.gitmodules`
-* Detects newly created repositories
-* Updates project paths
-* Regenerates grouped submodule entries
-* Removes broken references
-* Synchronizes local and remote structures
-* Preserves user-defined configuration where possible
-
----
-
-## 🤖 AI Repository Classifier
-
-Analyses
-
-* README files
-* Languages
-* Topics
-* Folder names
-* Source code
-* GitHub topics
-* Repository descriptions
-
-Automatically predicts the most appropriate category.
-
----
-
-## 🌐 Automatic Portfolio Website
-
-Generates
-
-* Landing page
-* About page
-* Skills
-* Projects
-* Timeline
-* Awards
-* Publications
-* Competitions
-* Blog
-* Contact page
-
----
-
-## 📁 Folder-Based Navigation
-
-```
-Home
-
-↓
-
-Robotics
-
-↓
-
-Crop Protector Robot
-
-↓
-
-README
-
-↓
-
-Gallery
-
-↓
-
-Documentation
-
-↓
-
-Releases
-```
-
-Each folder becomes its own section with dedicated navigation.
-
----
-
-## 📊 Project Analytics
-
-Display
-
-* Stars
-* Forks
-* Watchers
-* Contributors
-* Commits
-* Releases
-* Languages
-* Repository size
-* Activity timeline
-
----
-
-## 🔍 AI Search Engine
-
-Search by
-
-* Technologies
-* Keywords
-* Topics
-* Programming language
-* Repository name
-* Author
-* Tags
-* Category
-
----
-
-## 🏷 Smart Tag Generator
-
-Automatically generates tags such as
-
-* Robotics
-* AI
-* STM32
-* ESP32
-* Python
-* ROS2
-* Biomedical
-* IoT
-* Computer Vision
-
----
-
-## 📸 Media Manager
-
-Automatically displays
-
-* Banner images
-* Screenshots
-* GIF demonstrations
-* Videos
-* PDFs
-* CAD models
-* Documentation
-
----
-
-## 📚 Documentation Generator
-
-Creates
-
-* README templates
-* API documentation
-* Architecture diagrams
-* Technology summaries
-* Dependency graphs
-
----
-
-## 🧠 AI Project Summary
-
-Generates
-
-* One-line summary
-* Executive summary
-* Technology stack
-* Problem statement
-* Features
-* Future roadmap
-
----
-
-## 🗂 Repository Health
-
-Checks
-
-* Missing README
-* Missing license
-* Missing screenshots
-* Broken links
-* Outdated dependencies
-* Build status
-* Documentation completeness
-
----
-
-## 📅 Timeline View
-
-Shows
-
-```
-2023
-
-↓
-
-2024
-
-↓
-
-2025
-
-↓
-
-2026
-
-↓
-
-Future Projects
-```
-
----
-
-## 📊 Technology Dashboard
-
-Interactive charts for
-
-* Languages
-* Frameworks
-* Repository growth
-* Commit frequency
-* Project categories
-* Skills
-
----
-
-## 🎨 Beautiful GitHub Pages
-
-Supports
-
-* Dark Mode
-* Light Mode
-* Responsive Design
-* Animated Cards
-* Interactive Graphs
-* Search
-* Filters
-* Category Navigation
-
----
-
-# 🔧 C++ Repository Manager
-
-Responsibilities
-
-* Read `.gitmodules`
-* Read Git configuration
-* Connect to GitHub API
-* Detect new repositories
-* Categorize repositories
-* Rewrite `.gitmodules`
-* Generate JSON metadata
-* Trigger website rebuild
-
----
-
-# 🏗 System Architecture
-
-```text
-GitHub Account
-      │
-      ▼
-Repository Scanner
-      │
-      ▼
-AI Classification Engine
-      │
-      ▼
-Category Generator
-      │
-      ▼
-.gitmodules Manager (C++)
-      │
-      ▼
-Portfolio Generator
-      │
-      ▼
-GitHub Pages Website
-```
-
----
-
-# 📂 Repository Structure
-
-```text
-PortfolioPilot-AI/
-
-├── cpp/
-│   ├── gitmodules_manager/
-│   ├── github_api/
-│   ├── category_engine/
-│   └── metadata_generator/
-│
-├── ai/
-├── scanner/
-├── portfolio/
-├── website/
-├── themes/
-├── github_pages/
-├── assets/
-├── docs/
-├── templates/
-├── api/
-├── tests/
-├── docker/
-├── config/
-├── examples/
-└── README.md
-```
-
----
-
-# ⚙ Technology Stack
-
-### Backend
-
-* C++17
-* CMake
-* libgit2
-* libcurl
-* OpenSSL
-
-### AI
-
-* Python
-* Sentence Transformers
-* Local LLM (optional)
-
-### Website
-
-* Astro or Next.js
-* TypeScript
-* Tailwind CSS
-
-### Database
-
-* SQLite
-* JSON Metadata
-
-### APIs
-
-* GitHub REST API
-* GitHub GraphQL API
-
----
-
-# 🌍 Applications
-
-* Student portfolios
-* Research laboratories
-* Open-source developers
-* Universities
-* Robotics teams
-* Startup engineering teams
-* Freelancers
-* Enterprise developer showcases
-
----
-
-# 🚀 Future Enhancements
-
-* AI-generated portfolio themes
-* Automatic project demo video creation
-* GitHub issue analytics
-* Skill-gap recommendations
-* Resume generation from repositories
-* LinkedIn synchronization
-* Research publication integration
-* Live repository dependency visualization
-* Multi-account portfolio support
-* Portfolio deployment to multiple hosting providers
-
----
-
-# 👨‍💻 Author
-
-**Samiru Nuwanaka**
-
-Biomedical Engineering • Artificial Intelligence • Robotics • Embedded Systems • Open Source Development
-
----
-
-# 📄 License
-
-MIT License
-
----
-
-> **PortfolioPilot AI** is an intelligent GitHub portfolio automation platform that transforms repositories into a structured, searchable, and visually engaging developer website. By combining GitHub APIs, C++ automation, AI-based repository classification, and GitHub Pages generation, it keeps your portfolio organized and up to date with minimal manual effort.
+# Hi there 👋, I'm Samiru Nuwanaka
+<p align="center">
+      <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&center=true&vCenter=true&width=400&lines=Biomedical+Engineer;AI+%26+Embedded" />
+      <br>
+      <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&center=true&vCenter=true&width=600&lines=Electronics+%26+Telecommunication+Department;Enthusiast" />
+</p>
+
+## 🔭 About Me
+I'm a **BioMedical Engineering student at the University of Moratuwa (UoM)** passionate about the intersection of **healthcare and technology**. I enjoy exploring **medical devices, data analysis, and software solutions** for healthcare innovation.  
+
+- 🌱 I’m currently learning **Python for data analysis and medical AI applications**
+- ⚡ Fun fact: I love combining **electronics, programming, and healthcare projects** to solve real-world problems
+
+
+<h2>🛠️ Tech Stack</h2>
+
+<table align="center">
+      <tr>
+            <th>Languages</th>
+            <th>Frameworks & Libraries</th>
+            <th>Tools & Platforms</th>
+            <th>Databases</th>
+      </tr>
+      <tr>
+            <td style="display:flex;">
+                  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" width="40" height="40"/>
+                  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript" width="40" height="40"/>
+                  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" alt="C++" width="40" height="40"/>
+                  <!---<a href="https://flutlab.io"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flutter/flutter-original.svg" alt="Flutter" width="40" height="40"/></a>--->
+            </td>
+            <td style="display:flex;">
+                  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React" width="40" height="40"/>
+                  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js" width="40" height="40"/>
+                  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" alt="Spring Boot" width="40" height="40"/>
+            </td>
+            <td style="display:flex;">
+                  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" width="40" height="40"/>
+                  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" alt="Linux" width="40" height="40"/>
+                  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="VS Code" width="40" height="40"/>
+                  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/netbeans/netbeans-original.svg" alt="NetBeans" width="40" height="40"/>
+                  <img src="https://images.g2crowd.com/uploads/product/image/large_detail/large_detail_55da269609bde6556a387629b0594314/altium-altium-designer.png" alt="Altium Designer" width="40" height="40"/>
+                  <img src="https://img.icons8.com/color/48/solidworks.png" alt="SolidWorks" width="40" height="40"/>
+                  <img src="https://www.antigravityide.app/logo.png" alt="Antigravity" width="40" height="40"/>
+            </td>
+            <td style="display:flex;">
+                  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="MySQL" width="40" height="40"/>
+                  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="40" height="40"/>
+            </td>
+      </tr>
+</table>
+
+
+## 📈 GitHub Stats
+<div align="center" style="display:flex;">
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=samirunuwanaka&theme=tokyonight">
+</div>
+<p align="center">
+</p>
+## 📈 Activity & Languages
+
+<!-- Contribution heatmap (commit / push activity) -->
+<p align="center">
+      <a href="https://github.com/samirunuwanaka">
+            <img src="https://ghchart.rshah.org/samirunuwanaka" alt="Contribution chart" />
+      </a>
+</p>
+
+<!-- Activity graph: commits over time (fallback) -->
+<p align="center">
+      <img src="https://github-readme-activity-graph.vercel.app/graph?username=samirunuwanaka&theme=tokyo-night" alt="Activity graph" />
+</p>
+
+<!-- Language breakdown (compact) -->
+<p align="center">
+      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=samirunuwanaka&layout=compact&langs_count=8&theme=tokyonight" alt="Top languages" />
+</p>
+
+<!-- Quick stats badges -->
+<p align="center">
+      <a href="https://github.com/samirunuwanaka"><img src="https://img.shields.io/github/stars/samirunuwanaka?style=social" alt="GitHub stars"/></a>
+      <a href="https://github.com/samirunuwanaka"><img src="https://img.shields.io/github/forks/samirunuwanaka?style=social" alt="GitHub forks"/></a>
+      <a href="https://github.com/samirunuwanaka"><img src="https://img.shields.io/github/watchers/samirunuwanaka?style=social" alt="GitHub watchers"/></a>
+</p>
+
+<!-- Note: if any of these external image services are unavailable, let me know and I can add local fallbacks or shields per-repository. -->
+
+## 📫 How to reach me
+- Email: wasamirunuwanaka@gmail.com 
+- <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" 
+                   alt="LinkedIn" width="20" height="20"/>LinkedIn: [LinkedIn](https://www.linkedin.com/in/samiru-nuwanaka-39b6292a7)
+
+
+## 💻 Projects
+
+<table>
+      <tr>
+            <td width="170" valign="top">
+                  <a href="https://github.com/samirunuwanaka/sem-3-biomedical-devise-design-project">
+                        <img src="https://raw.githubusercontent.com/samirunuwanaka/sem-3-biomedical-devise-design-project-remake/main/Images/589110130_122224127384044682_594904010079708495_n.jpg" width="150"/>
+                  </a>
+            </td>
+            <td valign="top">
+                  <h3 align="center">Medical Device Prototype</h3>
+                  A sensor-based project for monitoring blood loss after delivery of a baby.<br>
+                  This helps reduce maternal deaths after childbirth.
+            </td>
+      </tr>
+      <tr>
+            <td width="170" valign="top">
+                  <a href="https://github.com/samirunuwanaka/CAME_Projects/tree/606422221ae398636d46dd115f92b6cc1498be5d">
+                        <img src="https://github.com/samirunuwanaka/CAME_Projects/blob/606422221ae398636d46dd115f92b6cc1498be5d/streamlit%20app.png" width="150"/>
+                  </a>
+            </td>
+            <td valign="top">
+                  <h3 align="center">FairVision: Bias Detection & Mitigation</h3>
+                  An end-to-end computer vision pipeline focused on identifying and mitigating demographic bias in custom CNN age classification systems.
+            </td>
+      </tr>
+</table>
+
+<a href="https://www.linkedin.com/in/samiru-nuwanaka-39b6292a7">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" 
+                   alt="LinkedIn" width="20" height="20"/> Certifications
+</a>
+<hr>
+
+## 🤝 Volunteering
+
+### 🎓 University Event Volunteer
+- Roteract Club, AIESEC iGV [LinkedIn](https://www.linkedin.com/in/samiru-nuwanaka-39b6292a7)
+- Coordinated logistics for student events
+
+🔗 More details on my [LinkedIn](https://www.linkedin.com/in/samiru-nuwanaka-39b6292a7) profile.
+
+<p align="center">
+      <a href="https://www.paypal.com/donate/?hosted_button_id=9ZD24346A5WSS">
+            <img src="https://img.shields.io/badge/Support%20via-PayPal-00457C?style=for-the-badge&logo=paypal" />
+      </a>
+</p>
