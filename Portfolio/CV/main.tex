@@ -1,0 +1,254 @@
+\documentclass[11pt,a4paper,sans]{moderncv}
+
+% ModernCV themes
+\moderncvstyle{banking}
+\moderncvcolor{blue}
+
+% Page margins
+\usepackage[scale=0.85]{geometry}
+
+% Colors, links, icons
+\usepackage[x11names]{xcolor}
+\usepackage{hyperref}
+
+% (Section header color defined above)
+
+% Personal data
+\name{Samiru}{Nuwanaka}
+\address{70/A/2, Sri Sumangala Mawatha}{Galle}{Sri Lanka}
+\email{wasamirunuwanaka@gmail.com}
+\phone{+94 766 693 8388}
+
+
+% Section header color
+\definecolor{cvblue}{RGB}{0, 51, 102} % professional blue
+\renewcommand*{\sectionfont}{\color{cvblue!80}\Large\bfseries}
+
+% Social links
+\newcommand{\linkedin}[1]{\href{https://www.linkedin.com/in/samiru-nuwanaka-39b6292a7}{\textcolor{cvblue!70}{\faLinkedin~#1}}}
+\newcommand{\github}[1]{\href{https://github.com/samirunuwanaka/}{\textcolor{black!70}{\faGithub~#1}}}
+\newcommand{\cvspace}{\vspace{5mm}}
+
+% Education links
+\newcommand{\campuslogo}{
+\begin{minipage}[t]{0.12\textwidth}
+\raggedleft
+\href{https://ent.uom.lk/bachelors/}{\includegraphics[height=7mm]{education/campus logo.png}}
+\end{minipage}
+}
+\newcommand{\ijselogo}{
+\begin{minipage}[t]{0.12\textwidth}
+\raggedleft
+\href{https://ijse.lk}{
+\includegraphics[height=6mm, width=9mm]{education/ijse logo.png}
+}
+\end{minipage}
+}
+
+% Company Logo
+% \newcommand{\}{
+% \begin{minipage}[t]{0.12\textwidth}
+% \raggedleft
+% \href{}{\includegraphics[height=7mm]{}}
+% \end{minipage}
+% }
+
+\begin{document}
+
+% -------------------
+\makecvtitle
+{\centering \color{cvblue}\large University of Moratuwa, Sri Lanka\par}
+{\centering \color{black!50}\small 70/A/2, Sri Sumangala Mawatha, Galle, Sri Lanka\par}\vspace{2mm}
+
+% Optional: highlight title manually
+{\color{cvblue!70}\centering \textbf{Biomedical Engineering Student | Internship Applicant}\par\vspace{2mm}}
+
+\vspace{-4.5cm}
+\noindent
+\hfill
+\begin{tikzpicture}
+\clip (0,0) ellipse (1.5cm and 2cm);
+\node at (0,0) {\includegraphics[height=4.5cm]{image.png}};
+% border line
+\draw[black!20, line width=0.6pt] (0,0) ellipse (1.5cm and 2cm);
+\end{tikzpicture}
+
+% LinkedIn left / GitHub right
+\vspace{5mm}
+\noindent
+\begin{minipage}[t]{0.5\textwidth}
+\linkedin{samiru-nuwanaka}
+\end{minipage}%
+\begin{minipage}[t]{0.5\textwidth}
+\raggedleft
+\github{samiru-nuwanaka}
+\end{minipage}
+
+% -------------------
+\section{\sectionfont{Profile}}
+Biomedical Engineering undergraduate at University of Moratuwa, passionate about medical device innovation, signal processing, and AI in healthcare. Skilled in programming, research, and hands-on lab work. Seeking an internship to apply technical skills in a real-world biomedical environment.
+
+% -------------------
+\section{\sectionfont{Education}}
+\vspace{0.2cm}
+\cventry{2023--Present}{BSc in Biomedical Engineering}{University of Moratuwa}{Sri Lanka}{}
+{
+    % \textbf{GPA:} 2.83/4.0 \newline
+\color{cvblue!80}Signal Processing, Physiological Systems Modelling}
+\cvspace
+\cventry{2024 \& 2026}{CAME \& CMJD Programs}{IJSE (Institute of Java and Software Engineering)}{Sri Lanka}{}%
+{\color{cvblue!80}AI \& ML, Programming Fundamentals, OOP, Databases, Web Development, Software Engineering Concepts}
+
+% -------------------
+\section{\sectionfont\textbf{Skills}}
+\hspace*{1cm}
+\begin{minipage}{0.9\textwidth}
+\begin{tabular}{p{5cm} p{10cm}}
+\textbf{Programming Languages:} & 
+\href{https://github.com/samiru-nuwanaka?tab=repositories&q=&type=source&language=Python}{Python}, 
+\href{https://github.com/samiru-nuwanaka?tab=repositories&q=&type=source&language=MATLAB}{MATLAB}, 
+\href{https://github.com/samiru-nuwanaka?tab=repositories&q=&type=source&language=C%2B%2B}{C++},
+\href{https://github.com/samiru-nuwanaka?tab=repositories&q=&type=source&language=Java}{Java},
+\href{https://github.com/samiru-nuwanaka?tab=repositories&q=&type=source&language=JavaScript}{JavaScript},
+\href{https://github.com/samiru-nuwanaka?tab=repositories&q=&type=source&language=Verilog}{Verilog}\\[1mm]
+
+\textbf{Software \& Tools:} & 
+\href{https://www.solidworks.com/}{SolidWorks}, 
+\href{https://www.altium.com/}{Altium Designer}, 
+\href{https://antigravity.google}{Antigravity},
+\href{https://www.mathworks.com/products/matlab.html}{MATLAB}, 
+Arduino, LTspice, Simulink, \href{https://www.altera.com/products/development-tools/quartus}{Quartus Prime} \\[1mm]
+
+% \textbf{Biomedical Skills:} & ECG/EEG Analysis, Medical Imaging, Prosthetic Design, Physiological Modelling \\[1mm]
+
+\textbf{Research \& Analytical:} & Data Analysis, Signal Processing, Literature Review, Report Writing \\[1mm]
+
+\textbf{Soft Skills:} & Teamwork, Communication, Problem Solving, Critical Thinking, Time Management
+\end{tabular}
+\end{minipage}
+
+% -------------------
+\section{\sectionfont\textbf{Projects}}
+\hspace*{1cm}
+\begin{minipage}{0.9\textwidth}
+
+\cvitem{\parbox[t]{0.9\textwidth}{\textbf{\href{https://github.com/samirunuwanaka/sem-3-biomedical-devise-design-project}{\color{cvblue}\faGithub \space Blood loss monitor for after baby delivery treatments}}}}{\hfill2025}
+
+\begin{minipage}[b]{0.82\textwidth}%
+Developed a low-cost sensor which detects blood loss over time for postpartum monitoring and early risk detection.
+\end{minipage}
+\hfill
+\campuslogo
+
+\cvspace
+
+\cvitem{\parbox[t]{0.9\textwidth}{\textbf{\href{https://github.com/samirunuwanaka/CAME_Projects/tree/606422221ae398636d46dd115f92b6cc1498be5d}{\color{cvblue}\faGithub \space FairFace Database analyse}}}}{\hfill2026}
+
+\begin{minipage}[b]{0.82\textwidth}%
+Developed a CNN based model to predict age of uploaded file via an interface of streamlit.
+\end{minipage}
+\hfill
+\ijselogo
+
+\cvspace
+
+\cvitem{\parbox[t]{0.9\textwidth}{\textbf{\href{https://github.com/samirunuwanaka/Lost-Found-System}{\color{cvblue}\faGithub \space Lost and Found System Model for university premises}}}}{\hfill2026}
+
+\begin{minipage}[b]{0.82\textwidth}%
+Collaborated on a Maven-based Lost \& Found Management System for the University of Moratuwa.\\
+Supported the implementation of features for efficient item reporting, tracking, and recovery.
+\end{minipage}
+\hfill
+\campuslogo
+
+\end{minipage}
+
+
+% -------------------
+%\section{\sectionfont{Research Experience}}
+%\cvitem{2024--2025}{\textbf{Biomedical Signal Processing Lab}, University of Moratuwa – Assisted in developing algorithms for noise reduction in ECG signals and co-authored a paper submitted to \emph{IEEE Biomedical Circuits}.}
+
+% -------------------
+% \section{\sectionfont{Internships \& Work Experience}}
+
+% \hspace*{1cm}
+% \begin{minipage}{0.9\textwidth}
+
+% \cvitem{\color{cvblue}\textbf{Research Intern – Biomedical Signal Processing Lab, University of Moratuwa}}{\hfill 2024}
+% % -------------------
+% \noindent
+% \begin{minipage}[b]{0.82\textwidth}
+% Developed ECG noise reduction algorithms and signal processing techniques using MATLAB. Contributed to research work and IEEE paper submission in biomedical circuits domain.
+% \end{minipage}
+% \hfill
+% \begin{minipage}[t]{0.12\textwidth}
+% \raggedleft
+% \includegraphics[height=8mm]{uom_logo.png}
+% \end{minipage}
+
+% \end{minipage}
+
+% -------------------
+\section{\sectionfont\textbf{Extracurricular Activities}}
+
+\hspace*{1cm}
+\begin{tabular}{p{0.75\textwidth} @{\hspace{5mm}:\hspace{5mm}} r}
+Worked in event handling for the “Are You Ready” Career Fair organized by the Rotaract Club at the University of Moratuwa. & 2026\\
+% Member, IEEE Student Branch – Participated in biomedical hackathons and workshops. & 2023--Present \\
+% Volunteer, Medical Device Innovation Club – Helped organize university-level competitions and student projects. & 2022--Present
+\end{tabular}
+
+% -------------------
+% \section{\sectionfont{Awards \& Certifications}}
+% \hspace*{1cm}
+% \begin{minipage}{0.9\textwidth}
+% \begin{tabular}{p{0.7\textwidth} @{\hspace{1cm}} r} 
+% Certification in Medical Imaging Analysis – Coursera & \href{https://www.coursera.org/verify/XYZ123}{ View Certificate \hspace{0.2mm} {\scriptsize \color{blue}\faLinkedin}} \\
+% Winner, University Innovation Challenge – Biomedical Track & \\
+% AI-Based Tumor Detection Project – University of Moratuwa & \href{https://www.linkedin.com/in/samiru-nuwanaka/detail/}{View Certificate} \\
+% \end{tabular}
+% \end{minipage}
+
+% -------------------
+\section{\sectionfont\textbf{Languages}}
+\hspace*{1cm}
+\begin{minipage}{0.9\textwidth}
+\cvitem{English}{Fluent}
+\cvitem{Sinhala}{Native}
+\end{minipage}
+
+% -------------------
+\section{\sectionfont\textbf{Interests}}
+\hspace*{1cm}
+\begin{minipage}{0.9\textwidth}
+Biomedical AI, Medical Robotics, IC fabrication, Hiking, Music
+\end{minipage}
+
+% -------------------
+% \section{\sectionfont\textbf{References}}
+
+% \hspace*{1cm}
+% \begin{tabular}{ll}
+
+% \begin{minipage}[t]{0.5\textwidth}
+% {\color{cvblue}\textbf{Dr. Ajith Pasqual}} \\
+% Senior Lecturer\\
+% University of Moratuwa \\
+% Email: \href{mailto:pasqual@uom.lk}{pasqual@uom.lk} \\
+% Phone: \href{tel:+94777413099}{+94 77 741 3099}
+% \end{minipage}
+
+% &
+
+% \begin{minipage}[t]{0.5\textwidth}
+% {\color{cvblue}\textbf{Dr. Nimal Perera}} \\
+% Senior Lecturer \\
+% Department of Biomedical Engineering \\
+% University of Moratuwa \\
+% Email: \href{mailto:nimal@uom.lk}{nimal@uom.lk} \\
+% Phone: \href{tel:+9471234567}{+94 71 234 5678}
+% \end{minipage}%
+
+% \end{tabular}
+
+\end{document}
