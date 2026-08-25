@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Samiru Nuwanaka | PortfolioPilot AI - Intelligent Repository & Portfolio Generator</title>
+    
+    <!-- Meta & SEO Tags -->
+    <meta name="description" content="Portfolio of Samiru Nuwanaka - Biomedical Engineering Undergraduate at University of Moratuwa, specialized in AI, Robotics, Signal Processing, and Developer Automation with PortfolioPilot AI.">
+    <meta name="keywords" content="Samiru Nuwanaka, Biomedical Engineering, PortfolioPilot AI, C++, Python, Streamlit, Robotics, Artificial Intelligence, GitHub Pages">
+    <meta name="author" content="Samiru Nuwanaka">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="Samiru Nuwanaka | PortfolioPilot AI">
+    <meta property="og:description" content="Intelligent GitHub portfolio generator and project categorization platform.">
+    <meta property="og:image" content="PortfolioPilot.png">
+    <meta property="og:url" content="https://samirunuwanaka.github.io/Portfolio">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Header / Navbar -->
+    <header class="header" id="navbar">
+        <div class="container nav-container">
+            <a href="#hero" class="logo-group" id="brand-logo">
+                <div class="logo-icon">P</div>
+                <div class="logo-text">Portfolio<span>Pilot</span></div>
+                <div class="status-badge" id="ai-status">
+                    <div class="status-pulse"></div> C++ Engine Active
+                </div>
+            </a>
+
+            <ul class="nav-links" id="main-nav-links">
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#category-code" class="nav-link">Classifier Code</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#analytics" class="nav-link">Analytics</a></li>
+                <li><a href="#timeline" class="nav-link">Timeline</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <button class="theme-toggle" id="theme-toggle" title="Toggle Dark/Light Mode">☀️</button>
+                <a href="https://github.com/samirunuwanaka" target="_blank" class="btn btn-outline" id="nav-github-link">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+                    GitHub
+                </a>
+                <a href="#projects" class="btn btn-primary" id="nav-cta-btn">Explore Projects</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero" id="hero">
+            <div class="container hero-grid">
+                <div class="hero-content">
+                    <div class="hero-profile-tag">
+                        <img src="profile.png" alt="Samiru Nuwanaka Profile" class="hero-avatar-mini" id="hero-avatar">
+                        <span>Samiru Nuwanaka • University of Moratuwa</span>
+                    </div>
+
+                    <h1 class="hero-title" id="main-heading">
+                        Biomedical Engineering <br>
+                        <span class="highlight">& AI / Robotics Innovator</span>
+                    </h1>
+
+                    <p class="hero-subtitle">
+                        Powered by <strong>PortfolioPilot AI</strong> — Automated GitHub Repository Categorization Engine
+                    </p>
+
+                    <p class="hero-description">
+                        Biomedical Engineering student passionate about medical device design, signal processing, machine learning, and C++ git submodule automation. Transforming multi-domain repositories into structured, self-maintaining developer showcases.
+                    </p>
+
+                    <div class="hero-metrics">
+                        <div class="metric-item">
+                            <div class="metric-val">06+</div>
+                            <div class="metric-lbl">Repositories</div>
+                        </div>
+                        <div class="metric-item">
+                            <div class="metric-val">05</div>
+                            <div class="metric-lbl">Categories</div>
+                        </div>
+                        <div class="metric-item">
+                            <div class="metric-val">C++17</div>
+                            <div class="metric-lbl">Engine Tech</div>
+                        </div>
+                        <div class="metric-item">
+                            <div class="metric-val">100%</div>
+                            <div class="metric-lbl">Git Synced</div>
+                        </div>
+                    </div>
+
+                    <div class="hero-cta">
+                        <a href="#projects" class="btn btn-primary">
+                            <span>Explore Categorized Projects</span>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                        </a>
+                        <a href="#category-code" class="btn btn-outline">
+                            <span>Inspect Classifier Code</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Hero Interactive Code Card -->
+                <div class="hero-code-card" id="hero-code-card">
+                    <div class="code-header">
+                        <div class="code-dots">
+                            <div class="code-dot red"></div>
+                            <div class="code-dot yellow"></div>
+                            <div class="code-dot green"></div>
+                        </div>
+                        <div class="code-title">PortfolioPilot::CategoryEngine.cpp</div>
+                    </div>
+                    <pre class="code-body"><code><span class="cmnt">// C++17 Category Classification Engine</span>
+<span class="type">ClassificationResult</span> <span class="fn">CategoryEngine::classify</span>(<span class="kw">const</span> <span class="type">RepositoryInfo</span>&amp; repo) {
+    <span class="type">ClassificationResult</span> result;
+    <span class="type">double</span> maxScore = 0.0;
+    <span class="type">string</span> bestCategory = <span class="str">"General"</span>;
+
+    <span class="kw">for</span> (<span class="kw">const</span> <span class="kw">auto</span>&amp; pair : categoryKeywords_) {
+        <span class="type">double</span> score = calculateCategoryScore(pair.first, repo);
+        <span class="kw">if</span> (score &gt; maxScore) {
+            maxScore = score;
+            bestCategory = pair.first;
+        }
+    }
+    result.primaryCategory = bestCategory;
+    result.suggestedFolderPath = getFolderPath(bestCategory, repo.name);
+    <span class="kw">return</span> result;
+}</code></pre>
+                </div>
+            </div>
+        </section>
+
+        <!-- Project Categorization Code & AI Showcase -->
+        <section id="category-code" style="background: rgba(0, 0, 0, 0.2); border-top: 1px solid var(--border-color); border-bottom: 1px solid var(--border-color);">
+            <div class="container">
+                <div class="section-title-wrap">
+                    <span class="section-tag">Backend Architecture</span>
+                    <h2 class="section-title">Project Categorization Code</h2>
+                    <p class="section-desc">
+                        As detailed in the <code>README.md</code> specifications — PortfolioPilot AI uses a C++17 rule engine alongside a Python NLP classifier to auto-sort repositories into structured categories.
+                    </p>
+                </div>
+
+                <div class="code-showcase-grid">
+                    <!-- Left: Tabbed Code Viewer -->
+                    <div class="code-window" id="code-viewer-window">
+                        <div class="tab-bar">
+                            <button class="tab-btn active" data-tab="tab-cpp-engine">category_engine.cpp</button>
+                            <button class="tab-btn" data-tab="tab-py-classifier">classifier.py</button>
+                            <button class="tab-btn" data-tab="tab-cpp-gitmodules">gitmodules_manager.cpp</button>
+                        </div>
+
+                        <!-- C++ Engine Panel -->
+                        <div class="code-content-panel active" id="tab-cpp-engine">
+<pre><code><span class="cmnt">// PortfolioPilot C++ Category Classification Engine</span>
+#include "category_engine.hpp"
+
+namespace PortfolioPilot {
+
+void CategoryEngine::initializeDefaultRules() {
+    <span class="cmnt">// Biomedical & Healthcare</span>
+    addCategoryRule(<span class="str">"Biomedical"</span>, {<span class="str">"biomedical"</span>, <span class="str">"ecg"</span>, <span class="str">"postpartum"</span>, <span class="str">"vital signs"</span>}, 1.5);
+    
+    <span class="cmnt">// Artificial Intelligence & Machine Learning</span>
+    addCategoryRule(<span class="str">"Artificial Intelligence"</span>, {<span class="str">"ai"</span>, <span class="str">"deep learning"</span>, <span class="str">"cnn"</span>, <span class="str">"fairface"</span>}, 1.4);
+    
+    <span class="cmnt">// Robotics & Embedded Systems</span>
+    addCategoryRule(<span class="str">"Robotics"</span>, {<span class="str">"robotics"</span>, <span class="str">"ros2"</span>, <span class="str">"crop protector"</span>, <span class="str">"autonomous"</span>}, 1.5);
+    addCategoryRule(<span class="str">"Embedded Systems"</span>, {<span class="str">"embedded"</span>, <span class="str">"stm32"</span>, <span class="str">"esp32"</span>, <span class="str">"arduino"</span>}, 1.3);
+}
+
+ClassificationResult CategoryEngine::classify(const RepositoryInfo&amp; repo) const {
+    <span class="cmnt">// Computes keyword matches & weights across repo name, README, & topics</span>
+    ...
+}
+
+} // namespace PortfolioPilot</code></pre>
+                        </div>
+
+                        <!-- Python Classifier Panel -->
+                        <div class="code-content-panel" id="tab-py-classifier">
+<pre><code><span class="cmnt"># PortfolioPilot Python AI Classifier (NLP & Keyword Taxonomy)</span>
+import re
+import json
+
+TAXONOMY = {
+    <span class="str">"Biomedical"</span>: [<span class="str">"biomedical"</span>, <span class="str">"postpartum"</span>, <span class="str">"ecg"</span>, <span class="str">"vital signs"</span>],
+    <span class="str">"Artificial Intelligence"</span>: [<span class="str">"ai"</span>, <span class="str">"cnn"</span>, <span class="str">"streamlit"</span>, <span class="str">"fairface"</span>],
+    <span class="str">"Robotics"</span>: [<span class="str">"robotics"</span>, <span class="str">"ros2"</span>, <span class="str">"crop protector"</span>, <span class="str">"arduino"</span>]
+}
+
+def classify_repository(name, description, topics, readme=""):
+    text = f"{name} {description} {' '.join(topics)} {readme}".lower()
+    scores = {}
+    for category, keywords in TAXONOMY.items():
+        matches = [kw for kw in keywords if kw in text]
+        if matches:
+            scores[category] = len(matches)
+    
+    primary = max(scores, key=scores.get) if scores else "General"
+    folder = f"{primary.replace(' ', '_')}/{name}"
+    return {
+        "repository": name,
+        "primary_category": primary,
+        "suggested_folder_path": folder
+    }</code></pre>
+                        </div>
+
+                        <!-- Gitmodules Manager Panel -->
+                        <div class="code-content-panel" id="tab-cpp-gitmodules">
+<pre><code><span class="cmnt">// C++ .gitmodules Hierarchy Generator</span>
+#include "gitmodules_manager.hpp"
+
+namespace PortfolioPilot {
+
+std::string GitmodulesManager::generateGitmodulesContent() const {
+    std::ostringstream ss;
+    ss << <span class="str">"# PortfolioPilot AI Generated .gitmodules File\n\n"</span>;
+
+    for (const auto&amp; sub : submodules_) {
+        ss << <span class="str">"[submodule \""</span> << sub.path << <span class="str">"\"]\n"</span>;
+        ss << <span class="str">"\tpath = "</span> << sub.path << <span class="str">"\n"</span>;
+        ss << <span class="str">"\turl = "</span> << sub.url << <span class="str">"\n\n"</span>;
+    }
+    return ss.str();
+}
+
+} // namespace PortfolioPilot</code></pre>
+                        </div>
+                    </div>
+
+                    <!-- Right: Live Interactive Sandbox -->
+                    <div class="sandbox-card" id="sandbox-widget">
+                        <div class="sandbox-title">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+                            <span>Live Categorization Engine Sandbox</span>
+                        </div>
+                        <p style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 1rem;">
+                            Test the C++ / Python taxonomy algorithm in real time on any repository parameters:
+                        </p>
+
+                        <div class="sandbox-presets">
+                            <span class="preset-chip" data-preset="postpartum">📌 Postpartum Monitor</span>
+                            <span class="preset-chip" data-preset="fairface">📌 FairFace CNN</span>
+                            <span class="preset-chip" data-preset="crop">📌 Crop Robot</span>
+                            <span class="preset-chip" data-preset="lost">📌 Lost & Found System</span>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label" for="sandbox-name">Repository Name</label>
+                            <input type="text" id="sandbox-name" class="form-input" value="postpartum-blood-monitor">
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label" for="sandbox-desc">Description</label>
+                            <input type="text" id="sandbox-desc" class="form-input" value="Blood loss monitor for after baby delivery treatments using biomedical sensors">
+                        </div>
+
+                        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem;">
+                            <div class="form-group">
+                                <label class="form-label" for="sandbox-lang">Primary Language</label>
+                                <input type="text" id="sandbox-lang" class="form-input" value="C++">
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label" for="sandbox-topics">Topics / Keywords</label>
+                                <input type="text" id="sandbox-topics" class="form-input" value="biomedical, sensors, postpartum">
+                            </div>
+                        </div>
+
+                        <button class="btn btn-primary" id="sandbox-run-btn" style="width: 100%; justify-content: center; margin-top: 0.5rem;">
+                            <span>Run Categorization Engine</span>
+                        </button>
+
+                        <div class="sandbox-output">
+                            <div class="output-row">
+                                <span class="output-label">Assigned Category:</span>
+                                <span class="output-value" id="out-cat">Biomedical & Healthcare</span>
+                            </div>
+                            <div class="output-row">
+                                <span class="output-label">Confidence Score:</span>
+                                <span class="output-value" id="out-conf">98%</span>
+                            </div>
+                            <div class="output-row">
+                                <span class="output-label">Matched Keywords:</span>
+                                <span class="output-value" id="out-keywords" style="color: var(--primary-glow);">biomedical, postpartum</span>
+                            </div>
+                            <div class="output-row">
+                                <span class="output-label">Generated Folder:</span>
+                                <span class="output-value" id="out-folder" style="color: var(--accent-purple);">Biomedical/postpartum-blood-monitor</span>
+                            </div>
+                            <div style="margin-top: 0.75rem; border-top: 1px dashed var(--border-color); padding-top: 0.5rem;">
+                                <div class="output-label" style="margin-bottom: 0.25rem;">.gitmodules Entry:</div>
+                                <pre id="out-gitmodules" style="font-size: 0.75rem; color: #9ca3af; white-space: pre-wrap; word-break: break-all;"></pre>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Categorized Projects Gallery -->
+        <section id="projects">
+            <div class="container">
+                <div class="section-title-wrap">
+                    <span class="section-tag">Repository Showcase</span>
+                    <h2 class="section-title">Categorized Projects</h2>
+                    <p class="section-desc">
+                        Explore projects auto-classified by PortfolioPilot AI across Biomedical Engineering, Artificial Intelligence, Robotics, and Software Systems.
+                    </p>
+                </div>
+
+                <!-- Controls Bar -->
+                <div class="controls-bar">
+                    <div class="category-pills" id="category-filter-pills">
+                        <button class="pill-btn active" data-category="all">All (6)</button>
+                        <button class="pill-btn" data-category="biomedical">Biomedical (2)</button>
+                        <button class="pill-btn" data-category="ai">AI & ML (1)</button>
+                        <button class="pill-btn" data-category="robotics">Robotics (1)</button>
+                        <button class="pill-btn" data-category="software">Software (1)</button>
+                        <button class="pill-btn" data-category="opensource">Open Source (1)</button>
+                    </div>
+
+                    <div class="search-box">
+                        <span class="search-icon">🔍</span>
+                        <input type="text" class="search-input" id="search-input" placeholder="Search by title, tag, or technology...">
+                    </div>
+                </div>
+
+                <!-- Projects Grid -->
+                <div class="projects-grid" id="projects-grid">
+                    <!-- Dynamic rendering by script.js -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Interactive Technology Dashboard & Analytics -->
+        <section id="analytics" style="background: rgba(0, 0, 0, 0.15); border-top: 1px solid var(--border-color);">
+            <div class="container">
+                <div class="section-title-wrap">
+                    <span class="section-tag">Technology & Skills</span>
+                    <h2 class="section-title">Analytics & Skill Dashboard</h2>
+                    <p class="section-desc">
+                        Empirical metrics on programming language distribution, core competencies, and project categories.
+                    </p>
+                </div>
+
+                <div class="analytics-grid">
+                    <!-- Programming Languages Breakdown -->
+                    <div class="analytics-card">
+                        <h3 class="chart-title">Programming Language Proficiency</h3>
+                        
+                        <div class="skill-bar-item">
+                            <div class="skill-info"><span class="skill-name">Python (AI / ML, Data Science)</span><span class="skill-pct">92%</span></div>
+                            <div class="skill-track"><div class="skill-fill" style="width: 92%;"></div></div>
+                        </div>
+
+                        <div class="skill-bar-item">
+                            <div class="skill-info"><span class="skill-name">C++ (Submodules, Embedded Systems)</span><span class="skill-pct">88%</span></div>
+                            <div class="skill-track"><div class="skill-fill" style="width: 88%;"></div></div>
+                        </div>
+
+                        <div class="skill-bar-item">
+                            <div class="skill-info"><span class="skill-name">MATLAB & Simulink (Signal Processing)</span><span class="skill-pct">85%</span></div>
+                            <div class="skill-track"><div class="skill-fill" style="width: 85%;"></div></div>
+                        </div>
+
+                        <div class="skill-bar-item">
+                            <div class="skill-info"><span class="skill-name">Java (OOP, Maven Enterprise)</span><span class="skill-pct">80%</span></div>
+                            <div class="skill-track"><div class="skill-fill" style="width: 80%;"></div></div>
+                        </div>
+
+                        <div class="skill-bar-item">
+                            <div class="skill-info"><span class="skill-name">JavaScript & Web Engineering</span><span class="skill-pct">82%</span></div>
+                            <div class="skill-track"><div class="skill-fill" style="width: 82%;"></div></div>
+                        </div>
+                    </div>
+
+                    <!-- Domain Competencies -->
+                    <div class="analytics-card">
+                        <h3 class="chart-title">Domain Expertise & CAD Tools</h3>
+
+                        <div class="skill-bar-item">
+                            <div class="skill-info"><span class="skill-name">Biomedical Signal Processing (ECG/EEG)</span><span class="skill-pct">94%</span></div>
+                            <div class="skill-track"><div class="skill-fill" style="width: 94%; background: linear-gradient(90deg, var(--accent-teal), var(--primary));"></div></div>
+                        </div>
+
+                        <div class="skill-bar-item">
+                            <div class="skill-info"><span class="skill-name">Computer Vision & CNN Architectures</span><span class="skill-pct">89%</span></div>
+                            <div class="skill-track"><div class="skill-fill" style="width: 89%; background: linear-gradient(90deg, var(--accent-purple), var(--accent-pink));"></div></div>
+                        </div>
+
+                        <div class="skill-bar-item">
+                            <div class="skill-info"><span class="skill-name">Hardware & CAD (SolidWorks, Altium)</span><span class="skill-pct">86%</span></div>
+                            <div class="skill-track"><div class="skill-fill" style="width: 86%; background: linear-gradient(90deg, var(--accent-amber), var(--accent-emerald));"></div></div>
+                        </div>
+
+                        <div class="skill-bar-item">
+                            <div class="skill-info"><span class="skill-name">Robotics & Autonomous Control (ROS2)</span><span class="skill-pct">83%</span></div>
+                            <div class="skill-track"><div class="skill-fill" style="width: 83%; background: linear-gradient(90deg, var(--primary), var(--accent-teal));"></div></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Timeline Section -->
+        <section id="timeline">
+            <div class="container">
+                <div class="section-title-wrap">
+                    <span class="section-tag">Trajectory</span>
+                    <h2 class="section-title">Academic & Project Timeline</h2>
+                    <p class="section-desc">
+                        Key milestones in Biomedical Engineering studies, research projects, and software certifications.
+                    </p>
+                </div>
+
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-box">
+                            <span class="timeline-date">2026</span>
+                            <h3 class="timeline-title">PortfolioPilot AI & FairFace CNN</h3>
+                            <p class="timeline-desc">Engineered C++ repository classification system and trained ResNet CNN age prediction model (IJSE CAME & CMJD).</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-box">
+                            <span class="timeline-date">2026</span>
+                            <h3 class="timeline-title">Lost & Found Software System</h3>
+                            <p class="timeline-desc">Collaborated on enterprise Java/Maven premise tracking application for University of Moratuwa.</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-box">
+                            <span class="timeline-date">2025</span>
+                            <h3 class="timeline-title">Postpartum Blood Loss Monitor</h3>
+                            <p class="timeline-desc">Designed biomedical sensor system for early postpartum hemorrhage detection in hospital delivery wards.</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-box">
+                            <span class="timeline-date">2023 - Present</span>
+                            <h3 class="timeline-title">BSc in Biomedical Engineering</h3>
+                            <p class="timeline-desc">University of Moratuwa, Sri Lanka. Focusing on physiological modeling, medical instrumentation, & AI.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About & CV Section -->
+        <section id="about" style="background: rgba(0, 0, 0, 0.2); border-top: 1px solid var(--border-color);">
+            <div class="container">
+                <div class="section-title-wrap">
+                    <span class="section-tag">Developer Profile</span>
+                    <h2 class="section-title">About Samiru Nuwanaka</h2>
+                </div>
+
+                <div style="display: grid; grid-template-columns: 300px 1fr; gap: 2.5rem; align-items: center; max-width: 900px; margin: 0 auto;">
+                    <div style="text-align: center;">
+                        <img src="profile.png" alt="Samiru Nuwanaka" style="width: 220px; height: 220px; border-radius: 50%; object-fit: cover; border: 3px solid var(--primary-glow); box-shadow: var(--shadow-glow);">
+                        <h3 style="margin-top: 1rem; font-size: 1.3rem;">Samiru Nuwanaka</h3>
+                        <p style="font-size: 0.9rem; color: var(--text-muted);">Galle, Sri Lanka</p>
+                    </div>
+
+                    <div>
+                        <p style="font-size: 1.05rem; color: var(--text-main); margin-bottom: 1rem; line-height: 1.7;">
+                            Biomedical Engineering undergraduate at University of Moratuwa, passionate about medical device innovation, signal processing, and AI in healthcare. Skilled in programming, research, and hands-on lab work. Seeking an internship to apply technical skills in a real-world biomedical environment.
+                        </p>
+                        
+                        <div style="margin-bottom: 1.5rem;">
+                            <strong>Education:</strong>
+                            <ul style="margin-left: 1.25rem; color: var(--text-muted); font-size: 0.95rem;">
+                                <li>BSc in Biomedical Engineering — University of Moratuwa (2023–Present)</li>
+                                <li>CAME & CMJD Software Programs — IJSE (2024 & 2026)</li>
+                            </ul>
+                        </div>
+
+                        <div style="display: flex; gap: 1rem;">
+                            <a href="https://github.com/samirunuwanaka/samirunuwanaka/tree/main/docs/CV" target="_blank" class="btn btn-primary">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
+                                Download Full CV (PDF)
+                            </a>
+                            <a href="mailto:wasamirunuwanaka@gmail.com" class="btn btn-outline">
+                                Contact via Email
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Project Modal Popup -->
+    <div class="modal-overlay" id="modal-overlay">
+        <div class="modal-content">
+            <button class="modal-close" id="modal-close">&times;</button>
+            <h2 id="modal-title" style="font-size: 1.8rem; margin-bottom: 1rem;">Project Title</h2>
+            <div id="modal-body">
+                <!-- Modal details injected by script.js -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>© 2026 Samiru Nuwanaka. Generated with <strong>PortfolioPilot AI Engine</strong>.</p>
+            <p style="font-size: 0.8rem; margin-top: 0.5rem; color: var(--text-dim);">
+                Automated Repository Categorization & GitHub Pages Deployment Framework
+            </p>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
