@@ -46,11 +46,39 @@
 \end{minipage}
 }
 
+%Competition Links
+\newcommand{\sparklogo}{
+\begin{minipage}[t]{0.12\textwidth}
+\raggedleft
+\href{https://ent.uom.lk/bachelors/}{\includegraphics[height=7mm]{education/campus logo.png}}
+\end{minipage}
+}
+
 % Company Logo
 % \newcommand{\}{
 % \begin{minipage}[t]{0.12\textwidth}
 % \raggedleft
 % \href{}{\includegraphics[height=7mm]{}}
+% \end{minipage}
+% }
+
+%Club Logo
+% \newcommand{\rotaractlogo}{
+% \begin{minipage}[t]{0.12\textwidth}
+% \raggedleft
+% \href{https://ent.uom.lk/bachelors/}{\includegraphics[height=7mm]{education/campus logo.png}}
+% \end{minipage}
+% }
+% \newcommand{\leologo}{
+% \begin{minipage}[t]{0.12\textwidth}
+% \raggedleft
+% \href{https://ent.uom.lk/bachelors/}{\includegraphics[height=7mm]{education/campus logo.png}}
+% \end{minipage}
+% }
+% \newcommand{\buddhistsocietylogo}{
+% \begin{minipage}[t]{0.12\textwidth}
+% \raggedleft
+% \href{https://ent.uom.lk/bachelors/}{\includegraphics[height=7mm]{education/campus logo.png}}
 % \end{minipage}
 % }
 
@@ -70,16 +98,16 @@
   \centering
   \qrcode[height=3.0cm]{https://samirunuwanaka.github.io/samirunuwanaka}
 \end{minipage}%
-\hfill
-\begin{minipage}[c]{0.75\textwidth}
-  \raggedleft
-  \begin{tikzpicture}
-    \clip (0,0) ellipse (1.5cm and 2cm);
-    \node at (0,0) {\includegraphics[height=4.5cm]{image.png}};
-    % border line
-    \draw[black!20, line width=0.6pt] (0,0) ellipse (1.5cm and 2cm);
-  \end{tikzpicture}
-\end{minipage}
+% \hfill
+% \begin{minipage}[c]{0.75\textwidth}
+%   \raggedleft
+%   \begin{tikzpicture}
+%     \clip (0,0) ellipse (1.5cm and 2cm);
+%     \node at (0,0) {\includegraphics[height=4.5cm]{image.png}};
+%     % border line
+%     \draw[black!20, line width=0.6pt] (0,0) ellipse (1.5cm and 2cm);
+%   \end{tikzpicture}
+% \end{minipage}
 
 % LinkedIn left / GitHub right
 \vspace{5mm}
@@ -115,7 +143,7 @@ and hands-on laboratory work, with a strong motivation to contribute to innovati
 \vspace{0.2cm}
 \cventry{2023--Present}{BSc in Biomedical Engineering}{University of Moratuwa}{Sri Lanka}{}
 {
-    % \textbf{GPA:} 2.83/4.0 \newline
+    \textbf{GPA:} 3.35/4.0 \newline
 \color{cvblue!80}Signal Processing, Physiological Systems Modelling}
 \cvspace
 \cventry{2024 \& 2026}{CAME \& CMJD Programs}{IJSE (Institute of Java and Software Engineering)}{Sri Lanka}{}%
@@ -142,7 +170,8 @@ and hands-on laboratory work, with a strong motivation to contribute to innovati
 \href{https://www.mathworks.com/products/matlab.html}{MATLAB}, 
 Arduino, LTspice, 
 %Simulink,
-\href{https://www.altera.com/products/development-tools/quartus}{Quartus Prime} \\[1mm]
+\href{https://www.altera.com/products/development-tools/quartus}{Quartus Prime},
+\href{platformio.org}{platformio} \\[1mm]
 
 % \textbf{Biomedical Skills:} & ECG/EEG Analysis, Medical Imaging, Prosthetic Design, Physiological Modelling \\[1mm]
 
@@ -190,6 +219,16 @@ Supported the implementation of features for efficient item reporting, tracking,
 
 \cvspace
 
+\cvitem{\parbox[t]{0.9\textwidth}{\textbf{\href{ https://github.com/samirunuwanaka/Spark-Landslide-Detecting-Device}{\color{cvblue}\faGithub \space Rasberry Pi 5 development board based Landslide and flood forecast device}}}}{\hfill2026}
+
+\begin{minipage}[b]{0.82\textwidth}%
+Designed a rasberry pi 5 based landslide predictor with use of capacitor sensor array and rain fall sensor mainly with a central plattform to monitor each devices and get readings
+\end{minipage}
+\hfill
+\sparklogo
+
+\cvspace
+
 \cvitem{\parbox[t]{0.9\textwidth}{\textbf{\href{https://github.com/samirunuwanaka/PPG-model-simulate}{\color{cvblue}\faGithub \space Photoplethysmography (PPG) Signal Acquisition and Conditioning System}}}}{\hfill2026}
 
 \begin{minipage}[b]{0.82\textwidth}%
@@ -226,7 +265,10 @@ Designed and simulated an LTspice-based PPG signal acquisition and conditioning 
 
 \hspace*{1cm}
 \begin{tabular}{p{0.75\textwidth} @{\hspace{5mm}:\hspace{5mm}} r}
-Worked in event handling for the “Are You Ready” Career Fair organized by the Rotaract Club at the University of Moratuwa. & 2026\\
+Worked in logistics for the “Tharka” Event organized by the Leo Club at the University of Moratuwa. & 2025 \\ [10mm]
+Worked in Design Comittee for the Brainstorm Event organized by the IEEE EMBS Club with colobarate with MEDX at the University of Moratuwa. & 2026 \\ [10mm]
+Worked in event handling for the “Are You Ready” Career Fair organized by the Rotaract Club at the University of Moratuwa. & 2026\\ [10mm]
+Member of Buddhist Society & 2025 -- Present
 % Member, IEEE Student Branch – Participated in biomedical hackathons and workshops. & 2023--Present \\
 % Volunteer, Medical Device Innovation Club – Helped organize university-level competitions and student projects. & 2022--Present
 \end{tabular}
