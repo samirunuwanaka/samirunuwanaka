@@ -28,7 +28,7 @@
 % Social links
 \newcommand{\linkedin}[1]{\href{https://www.linkedin.com/in/samiru-nuwanaka-39b6292a7}{\textcolor{cvblue!70}{\faLinkedin~#1}}}
 \newcommand{\github}[1]{\href{https://github.com/samirunuwanaka/}{\textcolor{black!70}{\faGithub~#1}}}
-\newcommand{\cvspace}{\vspace{5mm}}
+\newcommand{\cvspace}{\vspace{2mm}}
 
 % Education links
 \newcommand{\campuslogo}{
@@ -62,25 +62,19 @@
 % \end{minipage}
 % }
 
-%Club Logo
-% \newcommand{\rotaractlogo}{
-% \begin{minipage}[t]{0.12\textwidth}
-% \raggedleft
-% \href{https://ent.uom.lk/bachelors/}{\includegraphics[height=7mm]{Club/rotaract logo.png}}
-% \end{minipage}
-% }
-% \newcommand{\leologo}{
-% \begin{minipage}[t]{0.12\textwidth}
-% \raggedleft
-% \href{https://ent.uom.lk/bachelors/}{\includegraphics[height=7mm]{club/leo logo.png}}
-% \end{minipage}
-% }
-% \newcommand{\buddhistsocietylogo}{
-% \begin{minipage}[t]{0.12\textwidth}
-% \raggedleft
-% \href{https://ent.uom.lk/bachelors/}{\includegraphics[height=7mm]{club/buddhist society logo.png}}
-% \end{minipage}
-% }
+% Club Logo
+\newcommand{\clubimage}[2]{%
+\begin{minipage}[t]{0.12\textwidth}
+\raggedleft
+\href{https://uom.lk/}{\includegraphics[height=7mm]{#1}}
+\end{minipage}%
+}
+\newcommand{\rotaractlogo}{\clubimage{Clubs and Organisation Logos/Rotaract UoM.png}}
+\newcommand{\leologo}{\clubimage{Clubs and Organisation Logos/Leo UoM.jpeg}}
+\newcommand{\buddhistsocietylogo}{\clubimage{Clubs and Organisation Logos/Buddist Club UoM.png}}
+\newcommand{\ieeelogo}{\clubimage{Clubs and Organisation Logos/IEEE UoM.png}}
+\newcommand{\embslogo}{\clubimage{Clubs and Organisation Logos/EMBS UoM.png}}
+\newcommand{\aieseclogo}{\clubimage{Clubs and Organisation Logos/AIESEC-UoM.png}}
 
 \begin{document}
 
@@ -227,24 +221,6 @@ Designed a rasberry pi 5 based landslide predictor with use of capacitor sensor 
 \hfill
 \sparklogo
 
-\cvspace
-
-\cvitem{\parbox[t]{0.9\textwidth}{\textbf{\href{https://github.com/samirunuwanaka/PPG-model-simulate}{\color{cvblue}\faGithub \space Photoplethysmography (PPG) Signal Acquisition and Conditioning System}}}}{\hfill2026}
-
-\begin{minipage}[b]{0.82\textwidth}%
-Designed and simulated an LTspice-based PPG signal acquisition and conditioning system featuring optical emitter driver, TIA, filtering, and PI feedback controller.
-\end{minipage}
-\hfill
-\campuslogo
-
-\cvspace
-
-\cvitem{\parbox[t]{0.9\textwidth}{\textbf{\href{https://github.com/samirunuwanaka/WhatsApp-Sheduler}{\color{cvblue}\faGithub \space WhatsApp Scheduler for Status and Mesages}}}}{\hfill2026}
-
-\begin{minipage}[b]{0.82\textwidth}%
-Made a apk file with collabaration of Cursor agent, antigravity, codex and github copilot to make message and status to send with in a sheduled window for not to send after window of shedule as the message value expires.
-\end{minipage}
-
 \end{minipage}
 
 
@@ -269,17 +245,84 @@ Made a apk file with collabaration of Cursor agent, antigravity, codex and githu
 % \end{minipage}
 
 % -------------------
+\section{\sectionfont\textbf{Assignments and Other }}
+
+\hspace*{1cm}
+\begin{minipage}{0.9\textwidth}
+
+\cvitem{\parbox[t]{0.9\textwidth}{\textbf{\href{https://github.com/samirunuwanaka/Biomechnics}{\color{cvblue}\faGithub \space Motion analysis and Signaal Analysis of human Body}}}}{\hfill ongoing}
+
+\begin{minipage}[b]{0.82\textwidth}%
+Analysis of human body motion and signal analysis using c3d and python to get the data from the sensors and analyse the data to get the results for the human body motion and signal analysis
+\end{minipage}
+\hfill
+\campuslogo
+
+\cvspace
+
+\cvitem{\parbox[t]{0.9\textwidth}{\textbf{\href{https://github.com/samirunuwanaka/PPG-model-simulate}{\color{cvblue}\faGithub \space Photoplethysmography (PPG) Signal Acquisition and Conditioning System}}}}{\hfill2026}
+
+\begin{minipage}[b]{0.82\textwidth}%
+Designed and simulated an LTspice-based PPG signal acquisition and conditioning system featuring optical emitter driver, TIA, filtering, and PI feedback controller.
+\end{minipage}
+\hfill
+\campuslogo
+
+\cvspace
+
+\cvitem{\parbox[t]{0.9\textwidth}{\textbf{\href{https://github.com/samirunuwanaka/WhatsApp-Sheduler}{\color{cvblue}\faGithub \space WhatsApp Scheduler for Status and Mesages}}}}{\hfill2026}
+
+\begin{minipage}[b]{0.82\textwidth}%
+Made a apk file with collabaration of Cursor agent, antigravity, codex and github copilot to make message and status to send with in a sheduled window for not to send after window of shedule as the message value expires.
+\end{minipage}
+
+\end{minipage}
+
+% -------------------
 \section{\sectionfont\textbf{Extracurricular Activities}}
 
 \hspace*{1cm}
-\begin{tabular}{p{0.75\textwidth} @{\hspace{5mm}:\hspace{5mm}} r}
-Worked in logistics for the “Tharka” Event organized by the Leo Club at the University of Moratuwa. & 2025 \\ [7mm]
-Worked in Design Comittee for the Brainstorm Event organized by the IEEE EMBS Club with colobarate with MEDX at the University of Moratuwa. & 2026 \\ [7mm]
-Worked in event handling for the “Are You Ready” Career Fair organized by the Rotaract Club at the University of Moratuwa. & 2026\\ [7mm]
-Member of Buddhist Society & 2025 -- Present
-% Member, IEEE Student Branch – Participated in biomedical hackathons and workshops. & 2023--Present \\
-% Volunteer, Medical Device Innovation Club – Helped organize university-level competitions and student projects. & 2022--Present
-\end{tabular}
+\begin{minipage}{0.9\textwidth}
+
+\cvitem{Worked in logistics for the “Tharka” Event organized by the Leo Club at the University of Moratuwa.}{\hfill\textbf{2025}}
+\begin{minipage}[b]{0.82\textwidth}%
+\end{minipage}
+\hfill
+\leologo
+
+\cvspace
+
+\cvitem{Worked in Design Committee for the Brainstorm Event organized by the IEEE EMBS Club in collaboration with MEDX at the University of Moratuwa.}{\hfill\textbf{2026}}
+\begin{minipage}[b]{0.82\textwidth}%
+\end{minipage}
+\hfill
+\ieeelogo
+
+\cvspace
+
+\cvitem{Worked in event handling for the “Are You Ready” Career Fair organized by the Rotaract Club at the University of Moratuwa.}{\hfill\textbf{2026}}
+\begin{minipage}[b]{0.82\textwidth}%
+\end{minipage}
+\hfill
+\rotaractlogo
+
+\cvspace
+
+\cvitem{Member of Buddhist Society}{\hfill\textbf{2025 -- Present}}
+\begin{minipage}[b]{0.82\textwidth}%
+\end{minipage}
+\hfill
+\buddhistsocietylogo
+
+\cvspace
+
+\cvitem{Worked in AIESEC B2B of iGV and approached companies to get sponsors for AIESEC global incoming volunteers.}{\hfill\textbf{2024}}
+\begin{minipage}[b]{0.82\textwidth}%
+\end{minipage}
+\hfill
+\aieseclogo
+
+\end{minipage}
 
 % -------------------
 % \section{\sectionfont{Awards \& Certifications}}
@@ -304,7 +347,7 @@ Member of Buddhist Society & 2025 -- Present
 \section{\sectionfont\textbf{Interests}}
 \hspace*{1cm}
 \begin{minipage}{0.9\textwidth}
-Biomedical AI, Medical Robotics, IC fabrication, Hiking, Music
+Biomedical AI, Medical Robotics, Medical Imaging, IC fabrication, Hiking, Music
 \end{minipage}
 
 %-------------------
